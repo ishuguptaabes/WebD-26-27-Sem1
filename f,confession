@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ek Zaroori Sawal ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffdee9 0%, #ffb3c6 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            padding: 20px;
+            position: relative;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 30px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(214, 51, 108, 0.25);
+            text-align: center;
+            max-width: 450px;
+            width: 100%;
+            z-index: 10;
+            position: relative;
+        }
+
+        .heart-icon {
+            font-size: 60px;
+            animation: heartbeat 1.2s infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.18); }
+        }
+
+        h1 {
+            color: #d6336c;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .message {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        .question {
+            color: #c2255c;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.3s, box-shadow 0.2s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-yes {
+            background-color: #ff4d6d;
+            color: white;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+        }
+
+        .btn-yes:hover {
+            background-color: #d6336c;
+            transform: scale(1.08);
+        }
+
+        .btn-no {
+            background-color: #f1f3f5;
+            color: #495057;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Hover karne par 'Nahi' button side mein khisak jayega */
+        .btn-no:hover {
+            transform: translateX(40px) rotate(10deg);
+            background-color: #e9ecef;
+        }
+
+        /* Celebration card default hidden rahega */
+        .celebration-card {
+            display: none;
+        }
+
+        /* Checkbox checked hone par main card chhup jayega aur celebration dikhega */
+        #yes-toggle:checked ~ .main-card {
+            display: none;
+        }
+
+        #yes-toggle:checked ~ .celebration-card {
+            display: block;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            font-size: 13px;
+            color: #d6336c;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <input type="checkbox" id="yes-toggle">
+
+    <!-- Main Proposal Card -->
+    <div class="card main-card">
+        <div class="heart-icon">💖</div>
+        <h1>Sunno na...</h1>
+        <p class="message">
+            Jabse tum meri zindagi mein aaye ho, sab kuch pehle se zyada khoobsurat lagne laga hai. Tumhari smile mere din ka sabse best part hai.
+        </p>
+        <p class="question">Kya tum mere saath hamesha rahoge? ❤️</p>
+
+        <div class="buttons">
+            <label for="yes-toggle" class="btn btn-yes">Haan, bilkul! 😍</label>
+            <div class="btn btn-no">Nahi</div>
+        </div>
+    </div>
+
+    <!-- Celebration Card (After clicking Yes) -->
+    <div class="card celebration-card">
+        <div class="heart-icon">🥰</div>
+        <h2>Yayyy!! ❤️</h2>
+        <p class="message">
+            Mujhe pata tha tum haan hi kahoge! Thank you meri zindagi ko itna special banane ke liye. Ab bas jaldi se ek coffee date fix karte hain! ☕💌
+        </p>
+        <label for="yes-toggle" class="back-link">Wapas dekho</label>
+    </div>
+
+</body>
+</html>
