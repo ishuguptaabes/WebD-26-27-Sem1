@@ -1,0 +1,83 @@
+<html>
+<head>
+    <title>form</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffe6f0 0%, #ffccd5 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        main {
+            background-color: #ffffff;
+            padding: 35px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(255, 77, 109, 0.2);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #d6336c;
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            color: #666666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        form {
+            text-align: left;
+        }
+
+        label {
+            color: #444444;
+            font-size: 14px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px 12px;
+            margin-top: 6px;
+            border: 1.5px solid #ffb3c1;
+            border-radius: 10px;
+            box-sizing: border-box;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+    </style>
+    <main>
+        <h1 align="center"><i>Aapke dil ka subscription</i></h1>
+        <p align="center">Fill out the form below to subscribe to my heart's newsletter.</p>
+
+        <form align="center">
+            <label for="name"><b>Aapka Naam:</b></label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+            <label for="email"><b>Email / Instagram ID:</b></label><br>
+            <input type="text" id="email" name="email" placeholder="@username or email" required><br><br>
+
+            <label for="plan"><b>Kaunsa Plan Chahiye?</b></label><br>
+            <select id="plan" name="plan">
+                <option value="free">Free Trial (Dosti)</option>
+                <option value="monthly">Monthly (Dates & Calls)</option>
+                <option value="lifetime">Lifetime (Forever ❤️)</option>
+            </select><br><br>
+
+            <label for="reason"><b>Kyun subscribe karna chahte ho?</b></label><br>
+            <textarea id="reason" name="reason" rows="4" cols="30" placeholder="Kuch pyaara sa likho..."></textarea><br><br>
+
+            <button type="submit">Subscribe Karo 💌</button>
+        </form>
+    </main>
+</body>
+</html>
